@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: cont-1
-          image: shaikmustafa/k8sfirst:dbimage
+          image: 9502651497/eks:dbimage
           ports:
             - containerPort: 3306
       imagePullSecrets:
